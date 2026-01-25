@@ -1,0 +1,1 @@
+pip install --platform manylinux2014_x86_64 --target=aws-layer/python/lib/python3.11/site-packages --implementation cp --python-version 3.11 --only-binary=:all: --upgrade pillow
